@@ -54,4 +54,4 @@ Multi Agent System/
 ```
 ## System Architecture
 
-![Multi-Agent Research System Architecture](assets/system-architecture.png)
+![Multi-Agent Research System Architecture](assets/system_architecture.png)
