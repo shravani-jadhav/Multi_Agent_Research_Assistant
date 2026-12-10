@@ -1,0 +1,21 @@
+# Core LangChain framework and LCEL (Runnables)
+langchain
+langchain-core
+
+# Groq LLM integration
+langchain-groq
+
+# Tavily search integration (LangChain tool)
+langchain-tavily
+tavily-python
+
+# ReAct agent / agent orchestration
+langgraph
+
+# Web scraping with BeautifulSoup
+beautifulsoup4
+requests
+lxml
+
+# Environment variable management
+python-dotenv
