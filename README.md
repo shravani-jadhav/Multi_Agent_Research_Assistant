@@ -31,7 +31,7 @@ It combines web search, web scraping, AI-powered report writing, and critical ev
 | Technology | Purpose |
 |---|---|
 | Python | Core programming language |
-| LangGraph | Agent workflow support |
+| LangChain | Agent development and orchestration |
 | Groq | LLM inference |
 | Tavily | Web search |
 | BeautifulSoup | Web scraping |
